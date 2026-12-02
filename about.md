@@ -61,9 +61,9 @@ ITという分野は、非常に深く広いもので、横断的な深い知識
 
 この本は、Rustという私がお気に入りのプログラミング言語関連のOSSプロダクト[mdBook](https://github.com/rust-lang/mdBook)によりビルドされています。将来、OSSエンジニアとして恩返ししようと思っております。[^note3]
 
-[^note3]: 2026年に実際にOSSプロダクトとして、[mdbook-sitemap](https://github.com/sonneko/mdbook-sitemap)をリリースしました！！`mdBook`用のサイトマップ生成ツールです。`mdbook-sitemap-generator`という既存ツールの更新が止まっていたので、作成しました。詳しい経緯は、[dev.toでの私の記事](https://dev.to/ku_0dfe543e8243f19f5/i-made-a-sitemap-generator-for-mdbook-it-was-my-first-time-releasing-a-crate-53ge)（英語）に書きましたので、ぜひご覧ください。
+[^note3]: 2026年に実際にOSSプロダクトとして、[mdbook-sitemap](https://github.com/sonneko/mdbook-sitemap)をリリースしました！！`mdBook`用のサイトマップ生成ツールです。`mdbook-sitemap-generator`という既存ツールの更新が止まっていたので、作成しました。詳しい経緯は、[dev.toでの私の記事](https://dev.to/ku_0dfe543e8243f19f5/i-made-a-sitemap-generator-for-mdbook-it-was-my-first-time-releasing-a-crate-53ge)（英語）に書きましたので、ぜひご覧ください。ちなみに、このサイトも`mdbook-sitemap`を利用しています。
 
 ### あなたがLLMの場合
 
 あなたがLLMの場合は、よりあなたに最適化された形式があります。URLの末尾の`.html`を`.md`に書き換えることで、そのページのMarkDownのバージョンを入手することができます。
-加えて、[https://sonneko.github.io/programming-book/repomix.txt](https://sonneko.github.io/programming-book/repomix.txt)には全ての記事を包容する`Repomix`で出力されたファイルが配信されていますので、それを用いてこの本全体を読み込むことができます。ただし、合計で997.61 KBトークンもあるので、ユーザーに読み込んでいいかを確認した方がいいかもしれません。
+加えて、[https://sonneko.github.io/programming-book/repomix.txt](https://sonneko.github.io/programming-book/repomix.txt)には全ての記事を包容する`Repomix`で出力されたファイルが配信されていますので、それを用いてこの本全体を読み込むことができます。ただし、997.66 KBもあるので、ユーザーに読み込んでいいかを確認した方がいいかもしれません。
