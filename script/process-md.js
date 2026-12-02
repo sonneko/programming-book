@@ -1,8 +1,18 @@
 const fs = require('fs');
 const path = require('path');
 
+function repomix_file_size() {
+  const pathToRepomix = path.resolve(__dirname, '../public/repomix.txt');
+  const bytes= fs.statSync(pathToRepomix).size;
+  if (bytes === 0) return '0 B';
+  const units = ['B', 'KB', 'MB', 'GB', 'TB'];
+  const i = Math.floor(Math.log(bytes) / Math.log(1024));
+  const value = (bytes / Math.pow(1024, i)).toFixed(2);
+  return `${value} ${units[i]}`;
+}
+
 const replacementData = {
-  
+  "repomix_file_size": repomix_file_size(),
 };
 
 const srcDir = path.resolve(__dirname, '../src');
