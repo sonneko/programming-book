@@ -235,8 +235,8 @@
 - [Tactixとは](17-formal-proof/004.md)
 - [演習](17-formal-proof/005.md)
 - [Mathlibの活用](17-formal-proof/006.md)
-- [Leanと他言語の連携](17-formal-proof/006.md)
-- [LeanとLLM](17-formal-proof/007.md)
+- [Leanと他言語の連携](17-formal-proof/007.md)
+- [LeanとLLM](17-formal-proof/008.md)
 
 # 付録1-クラウド関連の利用・設計の作法
 - [ページネーション](supple-1-cloud/001.md)
