@@ -34,10 +34,10 @@
             const path_to_root = "../";
             const default_light_theme = "light";
             const default_dark_theme = "navy";
-            window.path_to_searchindex_js = "../searchindex-16f0d6a8.js";
+            window.path_to_searchindex_js = "../searchindex-c1595b3e.js";
         </script>
         <!-- Start loading toc.js asap -->
-        <script src="../toc-7dd80726.js"></script>
+        <script src="../toc-06b17ec7.js"></script>
     </head>
     <body>
     <div id="mdbook-help-container">
@@ -177,7 +177,7 @@
                 <div id="mdbook-content" class="content">
                     <main>
                         <h1 id="変数定義と使用"><a class="header" href="#変数定義と使用">変数定義と使用</a></h1>
-<p>プログラミングを学ぶ上で、最も基本的で、かつ最も強力な概念の一つが「変数（<em>Variable</em>）」です。勘違いしてほしくないのは、「変数」という名前だが、変わらないことが大半であるということです。</p>
+<p>プログラミングを学ぶ上で、最も基本的で、かつ最も強力な概念の一つが「変数（<em>Variable</em>）」です。注意点としては、「変数」という名前だが、変わらないことが大半であるということです。</p>
 <h2 id="変数とはデータに名前をつける"><a class="header" href="#変数とはデータに名前をつける">変数とは：データに名前をつける</a></h2>
 <p>変数は、「データに名前をつけて保存しておくための箱」というように考えることができます。箱の中にデータを入れ、後でその名前を使って中身を取り出したり、計算に使ったり、違うデータを入れ直することができます。</p>
 <h2 id="実践レジの合計金額計算"><a class="header" href="#実践レジの合計金額計算">実践：レジの合計金額計算</a></h2>
@@ -211,7 +211,7 @@ print(f"オレンジの小計: {orange_total}円")
 print(f"税抜き合計: {total_price}円")
 print(f"税込合計（10%）: {int(total_with_tax)}円")
 </code></pre>
-<p>このように変数を使うことで、「どの数字が何の価格なのか」「どんな計算をしているのか」が、コードを読むだけで一目瞭然になります。これをプログラムの 「可読性（<em>Readability</em>）」 と呼びます。</p>
+<p>変数の中に数字が入る。逆に言えば、その変数の名前がその数字とは何かを教えてくれる情報になります。適切な名前をつけましょう。</p>
 <h2 id="変数の中身を書き換える再代入"><a class="header" href="#変数の中身を書き換える再代入">変数の中身を書き換える（再代入）</a></h2>
 <p>「変数」という名前の通り、その中身は後から変える（変えられる）ことができます。これを「再代入（<em>Reassignment</em>）」と呼びます。</p>
 <pre><code class="language-python"># 最初の価格
@@ -229,7 +229,7 @@ print(f"お菓子を買った後の残高: {wallet}円")
 <h2 id="変数名の付け方ルール命名規則"><a class="header" href="#変数名の付け方ルール命名規則">変数名の付け方ルール（命名規則）</a></h2>
 <p>プログラミングでは、変数名をつけるときに守るべきルールや習慣がそれぞれの言語に対してあります。</p>
 <p>別に1,2は守らなくても良いではないかと思うかもしれませんが、一般的にはこのルールですので、このルールを守らなければ共同作業はできません。一人しか見ないコードだったとしても、それなりに慣れてる人はこのルールに従います。</p>
-<p>どんな言語でも1のルールは当てはまりますが、例外的に、共通テストの情報で出題されるプログラミングの問題では、ローマ字を使う習慣があります。</p>
+<p>どんな言語でも1のルールは当てはまりますが、例外的に、共通テストの情報で出題されるプログラミングの問題では、ローマ字を使う悪習があります。</p>
 <ol>
 <li><strong>英単語を使う</strong>: 日本語ではなくローマ字で書く習慣があります。おそらく可読性やグローバル化による影響が理由です。</li>
 <li><strong>スネークケース</strong>: <code>total_price</code> のように、単語の間をアンダースコア <code>_</code> で繋ぎます。</li>
@@ -243,8 +243,7 @@ pirce = 200 # スペルミス！
 print(price) # 100のまま。「あれ？？」
 </code></pre>
 <p>これは初心者が必ず一度はハマる道ですので、動かないときはまずスペルを疑ってみましょう。但し、このような問題はVSCodeなどのコードエディタ/IDE=<code>Integrated Development Environment</code>などを用いることによって解決されます。</p>
-<h3 id="展望"><a class="header" href="#展望">展望</a></h3>
-<p>変数は、単独で使うよりも「型（データの種類）」と組み合わせて理解することで、さらに強力になります。次は、Pythonが扱うデータの種類について深掘りしていきましょう。</p>
+<p>次回は、変数の種類すなわち「型」という概念を導入します。</p>
 <p>参考：</p>
 <ul>
 <li><a href="https://docs.python.org/ja/3/reference/lexical_analysis.html#identifiers">Python公式: 識別子とキーワード</a></li>

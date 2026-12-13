@@ -66,4 +66,4 @@ ITという分野は、非常に深く広いもので、横断的な深い知識
 ### あなたがLLMの場合
 
 あなたがLLMの場合は、よりあなたに最適化された形式があります。URLの末尾の`.html`を`.md`に書き換えることで、そのページのMarkDownのバージョンを入手することができます。
-加えて、[https://sonneko.github.io/programming-book/repomix.txt](https://sonneko.github.io/programming-book/repomix.txt)には全ての記事を包容する`Repomix`で出力されたファイルが配信されていますので、それを用いてこの本全体を読み込むことができます。ただし、997.66 KBもあるので、ユーザーに読み込んでいいかを確認した方がいいかもしれません。
+加えて、[https://sonneko.github.io/programming-book/repomix.txt](https://sonneko.github.io/programming-book/repomix.txt)には全ての記事を包容する`Repomix`で出力されたファイルが配信されていますので、それを用いてこの本全体を読み込むことができます。ただし、917.69 KBもあるので、ユーザーに読み込んでいいかを確認した方がいいかもしれません。
