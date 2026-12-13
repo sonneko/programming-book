@@ -168,6 +168,8 @@
 - [カリー化](12-functional/003.md)
 - [データ志向](12-functional/004.md)
 - [OOPでも関数型！](12-functional/005.md)
+- [モナド](12-functional/006.md)
+- [カリー=ハワード同型対応](12-functional/007.md)
 
 # 13.セキュリティとネットワーク
 - [OSI参照モデルとプロトコルの哲学](13-security-network/001.md)
@@ -215,27 +217,39 @@
 - [畳み込み演算と画像処理](15-statistics-ai/013.md)
 - [古典的自然言語処理の智慧](15-statistics-ai/014.md)
 - [Attentionメカニズムと革命](15-statistics-ai/015.md)
-- [大規模言語モデル（LLM）の衝撃](15-statistics-ai/016.md)
-- [ノイズから生まれる生成AI](15-statistics-ai/017.md)
+- [大規模言語モデル](15-statistics-ai/016.md)
+- [ディフュージョン](15-statistics-ai/017.md)
 - [遺伝的アルゴリズムと進化](15-statistics-ai/018.md)
 - [強化学習と「報酬」の本質](15-statistics-ai/019.md)
-- [統計・AIが拓く未来の哲学](15-statistics-ai/020.md)
 
-# 付録1-各種APIの使い方
-- [LINEMessagingAPI](supple-1-api/001.md)
-- [GoogleDriveAPI](supple-1-api/002.md)
-- [GmailAPI](supple-1-api/003.md)
-- [GitHubAPI](supple-1-api/004.md)
-- [GeminiAPI](supple-1-api/005.md)
+# 16.AI活用
+- [AIと人間のそれぞれの特徴](16-ai-utilization/001.md)
+- [現代の大規模言語モデル](16-ai-utilization/002.md)
+- [プロンプトインジェクションの脅威](16-ai-utilization/003.md)
+- [コンテキストマネジメント](16-ai-utilization/004.md)
 
-# 付録2-各種レンタルサーバー・デプロイサービスのすすめ
-- [XServer](supple-2-hosting/001.md)
-- [Kagoya](supple-2-hosting/002.md)
-- [GoogleCloud](supple-2-hosting/003.md)
-- [AmazonWebService](supple-2-hosting/004.md)
-- [Vercel](supple-2-hosting/005.md)
-- [CloudFlare](supple-2-hosting/006.md)
-- [Firebase](supple-2-hosting/007.md)
+# 17.形式証明
+- [Leanとは](17-formal-proof/001.md)
+- [命題の扱い](17-formal-proof/002.md)
+- [自然数の自作](17-formal-proof/003.md)
+- [Tactixとは](17-formal-proof/004.md)
+- [演習](17-formal-proof/005.md)
+- [Mathlibの活用](17-formal-proof/006.md)
+- [Leanと他言語の連携](17-formal-proof/006.md)
+- [LeanとLLM](17-formal-proof/007.md)
+
+# 付録1-クラウド関連の利用・設計の作法
+- [ページネーション](supple-1-cloud/001.md)
+- [RESTAPI](supple-1-cloud/002.md)
+- [API仕様のマネジメント](supple-1-cloud/003.md)
+- [サーバレス](supple-1-cloud/004.md)
+- [VPS](supple-1-cloud/005.md)
+- [ドメイン(Web)](supple-1-cloud/006.md)
+
+# 付録2-OSSの作法
+- [OSSの精神](supple-2-open-source/001.md)
+- [コミュニティへの参加](supple-2-open-source/002.md)
+- [Contirubuter向けGithub活用法](supple-2-open-source/003.md)
 
 # 付録3-各種言語のすすめ
 - [各言語の共通点](supple-3-languages/001.md)
@@ -256,7 +270,7 @@
 - [広告・収益化の扱い](supple-4-law/002.md)
 
 # 付録5-蛇足
-- [筆者の紹介](supple-5-zatsusoku/001.md)
+- [筆者の紹介](supple-5-dasoku/001.md)
 
 # 付録6-オレオレ開発のすすめ
 - [オレオレ言語](supple-6-your-own/001.md)
@@ -268,3 +282,4 @@
 
 # その他
 - [プライバシーポリシー](privacy.md)
+- [免責事項](disclaimer.md)
